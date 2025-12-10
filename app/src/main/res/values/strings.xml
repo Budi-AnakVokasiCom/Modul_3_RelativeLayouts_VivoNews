@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Modul 3 Relative Layouts - Vivo News</string>
+    <string name="phone_name">Vivo V30 Pro</string>
+    <string name="phone_price">Rp 8.999.000</string>
+    <string name="phone_description">Vivo V30 Pro adalah smartphone kelas menengah atas yang menawarkan kamera unggulan dan performa kencang. Ditenagai oleh chipset MediaTek Dimensity 8200, ponsel ini siap menemani aktivitas harian Anda.</string>
+    <string name="memory">12 GB / 512 GB</string>
+    <string name="camera">50MP + 50MP + 50MP</string>
+    <string name="bookmark">Bookmark</string>
+</resources>
